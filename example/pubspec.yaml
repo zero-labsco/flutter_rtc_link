@@ -24,7 +24,7 @@ dependencies:
   # no NFC or Wi-Fi stack of its own. / 演示注入到插件配网通道的具体实现：插件只
   # 提供抽象（NfcTagBackend / WifiNetworkConnector），不自带 NFC 或 Wi-Fi 技术栈。
   ndef_record: ^1.5.0
-  nfc_manager: ^4.2.1
+  nfc_manager: ^4.4.0
   wifi_iot: ^0.4.0
 
 dev_dependencies:
